@@ -1,0 +1,32 @@
+{
+  "item.hotkettles.example_item": "Пример предмета",
+  "item.hotkettles.clay_mug": "Глиняная кружка",
+
+  "block.hotkettles.kettle":              "Чайник",
+  "block.hotkettles.apple_kettle":        "Чайник с яблочным сидром",
+  "block.hotkettles.bitter_kettle":       "Чайник с горькой водой",
+  "block.hotkettles.lava_kettle":         "Чайник с лавой",
+  "block.hotkettles.milk_kettle":         "Чайник с молоком",
+  "block.hotkettles.poison_kettle":       "Чайник с ядом",
+  "block.hotkettles.water_kettle":        "Чайник с водой",
+  "block.hotkettles.empty_mug":           "Пустая кружка",
+  "block.hotkettles.cup_of_water":        "Кружка воды",
+  "block.hotkettles.cup_of_water_hot":    "Кружка горячей воды",
+  "block.hotkettles.cup_of_milk":         "Кружка молока",
+  "block.hotkettles.cup_of_milk_hot":     "Кружка горячего молока",
+  "block.hotkettles.cup_of_lava":         "Кружка лавы",
+  "block.hotkettles.poison":              "Яд",
+  "block.hotkettles.apple_cider":         "Яблочный сидр",
+  "block.hotkettles.apple_cider_hot":     "Горячий сидр",
+  "block.hotkettles.bitter_water":        "Горькая вода",
+  "block.hotkettles.bitter_water_hot":    "Горячее какао",
+  "block.hotkettles.hot_chocolate":       "Горячий шоколад",
+  "block.hotkettles.latte":               "Латте",
+  "block.hotkettles.mocha":               "Моккачино",
+  "block.hotkettles.pumpkin_spice_latte": "Пряный тыквенный латте",
+  "block.hotkettles.rose_tea":            "Чай с розой",
+  "block.hotkettles.dandelion_tea":       "Чай из одуванчиков",
+  "block.hotkettles.fairy_tea":           "Чай фей",
+
+  "tab.hotkettles.kettle": "Hot Kettles"
+}

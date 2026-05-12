@@ -1,0 +1,67 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:belt_connector"
+  },
+  "transitional_item": {
+    "id": "create:belt_connector"
+  },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:belt_connector"
+        },
+        {
+          "item": "create:electron_tube"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:belt_connector"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create:belt_connector"
+        },
+        {
+          "item": "create:redstone_link"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:belt_connector"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create:belt_connector"
+        }
+      ],
+      "results": [
+        {
+          "id": "create:belt_connector"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "chance": 95.0,
+      "id": "vista:hollow_cassette"
+    },
+    {
+      "chance": 5.0,
+      "id": "minecraft:dried_kelp"
+    }
+  ],
+  "loops": 1
+}

@@ -1,0 +1,8 @@
+{
+  "config.toms_storage.basic_hopper_cooldown": "Задержка передачи базовой инвентарной воронки (в тиках)",
+  "text.autoconfig.toms_storage.option.basicHopperCooldown": "Задержка передачи базовой инвентарной воронки (в тиках)",
+  "config.jade.plugin_toms_storage.inventory_hopper": "Информация инвентарной воронки",
+  "key.toms_storage.open_terminal": "[Tom's Simple Storage] Открыть терминал",
+  "overlay.toms_storage.configurator_info": "Tom's Simple Storage: Оверлей конфигуратора",
+  "tooltip.toms_storage.inventory_configurator": "Настраивает взаимодействие каждого инвентаря\\с инвентарным коннектором.\\Подсвечивает окрашенные блоки."
+}

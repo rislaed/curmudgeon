@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "200",
+    "213",
+    "200"
+  ],
+  "key": {
+    "0": {
+      "item": "create:brass_casing"
+    },
+    "1": {
+      "item": "create:display_board"
+    },
+    "2": {
+      "tag": "c:glass_blocks/colorless"
+    },
+    "3": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "result": {
+    "id": "vista:television",
+    "count": 1
+  }
+}

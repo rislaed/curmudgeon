@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "111",
+    "121",
+    "000"
+  ],
+  "key": {
+    "0": {
+      "item": "create:brass_casing"
+    },
+    "1": {
+      "tag": "c:ingots/iron"
+    },
+    "2": {
+      "item": "minecraft:spyglass"
+    }
+  },
+  "result": {
+    "id": "vista:viewfinder",
+    "count": 1
+  }
+}

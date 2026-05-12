@@ -1,0 +1,8 @@
+{
+  "window.mode.up": "Двигать вверх",
+  "window.mode.down": "Двигать вниз",
+  "window.mode.left": "Двигать влево",
+  "window.mode.right": "Двигать вправо",
+  "step.mode.slide": "Выдвигать трап",
+  "step.mode.no_slide": "Не выдвигать трап"
+}

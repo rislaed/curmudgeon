@@ -1,0 +1,49 @@
+{
+  "block.createluminous.andesite_lantern": "Андезитовый фонарь",
+  "block.createluminous.andesite_lantern_1": "Полированный андезитовый фонарь",
+  "block.createluminous.andesite_lantern_2": "Тяжёлый андезитовый фонарь",
+
+  "block.createluminous.zinc_lantern": "Цинковый фонарь",
+  "block.createluminous.zinc_lantern_1": "Цинковый фонарь-капля",
+  "block.createluminous.zinc_lantern_2": "Цинковый фонарь-столб",
+
+  "block.createluminous.brass_lantern": "Латунный фонарь",
+  "block.createluminous.brass_lantern_1": "Викторианский латунный фонарь",
+  "block.createluminous.brass_lantern_2": "Укреплённый латунный фонарь",
+
+  "block.createluminous.copper_lantern": "Медный фонарь",
+  "block.createluminous.exposed_copper_lantern": "Потемневший медный фонарь",
+  "block.createluminous.weathered_copper_lantern": "Состаренный медный фонарь",
+  "block.createluminous.oxidized_copper_lantern": "Окисленный медный фонарь",
+
+  "block.createluminous.waxed_copper_lantern": "Вощёный медный фонарь",
+  "block.createluminous.waxed_exposed_copper_lantern": "Вощёный потемневший медный фонарь",
+  "block.createluminous.waxed_weathered_copper_lantern": "Вощёный состаренный медный фонарь",
+  "block.createluminous.waxed_oxidized_copper_lantern": "Вощёный окисленный медный фонарь",
+
+  "block.createluminous.copper_lantern_1": "Укреплённый медный фонарь",
+  "block.createluminous.exposed_copper_lantern_1": "Потемневший укреплённый медный фонарь",
+  "block.createluminous.weathered_copper_lantern_1": "Состаренный укреплённый медный фонарь",
+  "block.createluminous.oxidized_copper_lantern_1": "Окисленный укреплённый медный фонарь",
+
+  "block.createluminous.waxed_copper_lantern_1": "Вощёный укреплённый медный фонарь",
+  "block.createluminous.waxed_exposed_copper_lantern_1": "Вощёный потемневший укреплённый медный фонарь",
+  "block.createluminous.waxed_weathered_copper_lantern_1": "Вощёный состаренный укреплённый медный фонарь",
+  "block.createluminous.waxed_oxidized_copper_lantern_1": "Вощёный окисленный укреплённый медный фонарь",
+
+  "block.createluminous.copper_lantern_2": "Резной медный фонарь",
+  "block.createluminous.exposed_copper_lantern_2": "Потемневший резной медный фонарь",
+  "block.createluminous.weathered_copper_lantern_2": "Состаренный резной медный фонарь",
+  "block.createluminous.oxidized_copper_lantern_2": "Окисленный резной медный фонарь",
+  
+  "block.createluminous.waxed_copper_lantern_2": "Вощёный резной медный фонарь",
+  "block.createluminous.waxed_exposed_copper_lantern_2": "Вощёный потемневший резной медный фонарь",
+  "block.createluminous.waxed_weathered_copper_lantern_2": "Вощёный состаренный резной медный фонарь",
+  "block.createluminous.waxed_oxidized_copper_lantern_2": "Вощёный окисленный резной медный фонарь",
+
+  "block.createluminous.sturdy_lantern": "Прочный фонарь",
+  "block.createluminous.sturdy_lantern_1": "Обшитый прочный фонарь",
+  "block.createluminous.sturdy_lantern_2": "Бронированный прочный фонарь",
+
+  "creativetab.createluminous.luminous_tab": "Create: Luminous"
+}

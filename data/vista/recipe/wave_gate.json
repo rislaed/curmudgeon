@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "212",
+    "101"
+  ],
+  "key": {
+    "0": {
+      "item": "create:brass_casing"
+    },
+    "1": {
+      "item": "create:transmitter"
+    },
+    "2": {
+      "item": "create:shaft"
+    }
+  },
+  "result": {
+    "id": "vista:wave_gate",
+    "count": 1
+  }
+}

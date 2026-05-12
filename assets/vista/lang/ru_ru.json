@@ -1,0 +1,12 @@
+{
+  "block.vista.wave_gate": "Волновой шлюз",
+  "gui.vista.wave_gate.edit": "Настройка цели волнового шлюза",
+  "gui.vista.welcome.title": "Добро пожаловать в Vista",
+  "gui.vista.welcome.message": "Для работы некоторых функций Vista требуется установка видеобиблиотеки FFmpeg.\nПожалуйста, выберите способ её получения.\n\nЗагрузка произойдет один раз во время игры. Это может занять несколько минут.\n\nОтказ от установки отключит функцию %s.\n",
+  "gui.vista.welcome.disable": "Не устанавливать",
+  "gui.vista.welcome.install_defaults": "Установить по умолчанию",
+  "gui.vista.welcome.install_custom": "Пользовательская установка",
+  "gui.vista.welcome.custom_hint": "URL-адрес бинарных файлов FFmpeg:",
+  "gui.vista.welcome.download": "Скачать",
+  "gui.vista.refresh": "Обновить"
+}

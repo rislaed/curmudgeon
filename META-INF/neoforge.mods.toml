@@ -82,12 +82,12 @@ versionRange="*"
 ordering="BEFORE"
 side="CLIENT"
 
-[[dependencies.curmudgeon]]
-modId="fyrevariants"
-mandatory=false
-versionRange="*"
-ordering="AFTER"
-side="CLIENT"
+# [[dependencies.curmudgeon]]
+# modId="fyrevariants"
+# mandatory=false
+# versionRange="*"
+# ordering="AFTER"
+# side="CLIENT"
 
 [[dependencies.curmudgeon]]
 modId="hotkettles"
@@ -103,15 +103,43 @@ versionRange="*"
 ordering="BEFORE"
 side="CLIENT"
 
+# [[dependencies.curmudgeon]]
+# modId="plushie_buddies"
+# mandatory=false
+# versionRange="*"
+# ordering="BEFORE"
+# side="CLIENT"
+
 [[dependencies.curmudgeon]]
-modId="plushie_buddies"
+modId="toms_storage"
 mandatory=false
 versionRange="*"
 ordering="BEFORE"
 side="CLIENT"
 
 [[dependencies.curmudgeon]]
-modId="toms_storage"
+modId="aeronautics_utility_objects"
+mandatory=false
+versionRange="*"
+ordering="BEFORE"
+side="CLIENT"
+
+[[dependencies.curmudgeon]]
+modId="create_heavitite"
+mandatory=false
+versionRange="*"
+ordering="BEFORE"
+side="CLIENT"
+
+[[dependencies.curmudgeon]]
+modId="vsfluidlink"
+mandatory=false
+versionRange="*"
+ordering="BEFORE"
+side="CLIENT"
+
+[[dependencies.curmudgeon]]
+modId="sable_kardanwelle"
 mandatory=false
 versionRange="*"
 ordering="BEFORE"

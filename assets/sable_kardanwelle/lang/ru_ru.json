@@ -1,0 +1,17 @@
+{
+  "block.sable_kardanwelle.cardan_connector": "Карданный соединитель",
+  "item.sable_kardanwelle.cardan_connector": "Карданный соединитель",
+  "itemGroup.sable_kardanwelle.create_cardan_shafts": "Create: Карданные валы",
+  "subtitles.sable_kardanwelle.cardan_connect": "Карданный вал соединяется",
+  "subtitles.sable_kardanwelle.cardan_wind_click": "Карданный вал трещит",
+  "message.sable_kardanwelle.link_started": "Первая конечная точка готова. Выберите второй вал.",
+  "message.sable_kardanwelle.link_cancelled": "Соединение карданного вала отменено.",
+  "message.sable_kardanwelle.link_finished": "Карданный вал подключён.",
+  "message.sable_kardanwelle.link_failed.generic": "Не удалось установить соединение.",
+  "message.sable_kardanwelle.link_failed.busy": "Не удалось установить соединение: одна из конечных точек уже связана.",
+  "message.sable_kardanwelle.link_failed.dimension": "Не удалось установить соединение: обе конечные точки должны находиться в одном измерении.",
+  "message.sable_kardanwelle.link_failed.distance": "Не удалось установить соединение: конечные точки находятся слишком далеко друг от друга (максимум %s блоков).",
+  "message.sable_kardanwelle.link_failed.need_pair": "В слоте должно быть как минимум два карданных соединителя.",
+  "message.sable_kardanwelle.link_failed.self": "Не удалось установить соединение: нельзя соединить вал с самим собой.",
+  "message.sable_kardanwelle.link_failed.missing": "Не удалось установить соединение: первая конечная точка больше не существует."
+}

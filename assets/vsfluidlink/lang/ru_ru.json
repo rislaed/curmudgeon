@@ -1,0 +1,30 @@
+{
+  "block.vsfluidlink.hose_connector": "Шланговый соединитель",
+  "item.vsfluidlink.hose_connector.tooltip": "Упрощает транспортировку жидкостей между кораблями.\nНажмите правой кнопкой мыши с гаечным ключом, чтобы задать точку соединения,\nзатем нажмите правой кнопкой мыши по другому соединителю, чтобы связать их.",
+  "block.vsfluidlink.magnet_hose_connector": "Магнитный шланговый соединитель",
+  "item.vsfluidlink.magnet_hose_connector.tooltip": "Автоматически соединяется с другим соединителем, находящимся спереди.\nСоединение отключается по сигналу красного камня.",
+  "block.vsfluidlink.item_hose_connector": "Предметный шланговый соединитель",
+  "item.vsfluidlink.item_hose_connector.tooltip": "Упрощает транспортировку предметов между кораблями.\nНажмите правой кнопкой мыши с гаечным ключом, чтобы задать точку соединения,\nзатем нажмите правой кнопкой мыши по другому соединителю, чтобы связать их.\nДля работы требуется вращательная энергия (не менее 32 об/мин).",
+  "block.vsfluidlink.item_magnet_hose_connector": "Магнитный предметный шланговый соединитель",
+  "item.vsfluidlink.item_magnet_hose_connector.tooltip": "Автоматически соединяется с другим соединителем, находящимся спереди.\nСоединение отключается по сигналу красного камня.\nДля работы требуется вращательная энергия (не менее 32 об/мин).",
+  "block.vsfluidlink.electric_wire_connector": "Электрический проводной соединитель",
+  "item.vsfluidlink.electric_wire_connector.tooltip": "Упрощает передачу энергии (FE) между кораблями.\nНажмите правой кнопкой мыши с гаечным ключом, чтобы задать точку соединения,\nзатем нажмите правой кнопкой мыши по другому соединителю, чтобы связать их.",
+  "block.vsfluidlink.electric_magnet_wire_connector": "Магнитный электрический проводной соединитель",
+  "item.vsfluidlink.electric_magnet_wire_connector.tooltip": "Автоматически соединяется с другим соединителем, находящимся спереди.\nСоединение отключается по сигналу красного камня.",
+  "block.vsfluidlink.chain_connector": "Цепной соединитель",
+  "item.vsfluidlink.chain_connector.tooltip": "Упрощает передачу вращательной энергии между кораблями.\nНажмите правой кнопкой мыши с гаечным ключом, чтобы задать точку соединения,\nзатем нажмите правой кнопкой мыши по другому соединителю, чтобы связать их.",
+  "block.vsfluidlink.magnet_chain_connector": "Магнитный цепной соединитель",
+  "item.vsfluidlink.magnet_chain_connector.tooltip": "Автоматически соединяется с другим соединителем, находящимся спереди.\nСоединение отключается по сигналу красного камня.",
+
+  "creativetab.vsfluidlink_tab": "VS Шланговые соединители",
+
+  "vsfluidlink.message.selection_cleared": "Выбор сброшен",
+  "vsfluidlink.message.first_pos_selected": "Первая позиция выбрана: %s",
+  "vsfluidlink.message.second_pos_selected": "Вторая позиция выбрана и соединение установлено: %s",
+  "vsfluidlink.message.cannot_link_to_self": "Нельзя соединить с самим собой",
+  "vsfluidlink.message.distance_too_far": "Слишком большое расстояние",
+  "vsfluidlink.message.linked_successfully": "Соединение успешно установлено!",
+  "vsfluidlink.message.link_disconnected": "Соединение разорвано",
+  "vsfluidlink.message.world_to_world_restricted": "Соединение между блоками мира ограничено настройками конфигурации.",
+  "vsfluidlink.message.intra_ship_restricted": "Соединение в пределах одного корабля ограничено настройками конфигурации."
+}

@@ -1,0 +1,16 @@
+{
+  "itemGroup.create_heavitite.heavitite": "Create Aeronautics: Heavitite",
+  "block.create_heavitite.heavitite": "Хевитит",
+  "block.create_heavitite.heavitite_blend": "Хевититовая смесь",
+  "fluid_type.create_heavitite.heavitite_blend": "Хевититовая смесь",
+  "item.create_heavitite.heavitite_blend_bucket": "Ведро с хевититовой смесью",
+  "subtitles.create_heavitite.fluid.heavitite_blend.crystallize": "Хевитит закаляется",
+  "subtitles.create_heavitite.block.heavitite.place": "Хевитит глухо опускается",
+  "subtitles.create_heavitite.block.heavitite.break": "Хевитит разлетается на куски",
+  "subtitles.create_heavitite.block.heavitite.boom": "Нечто тяжёлое достигает коренной породы",
+  "create_heavitite.weight": "Масса",
+  "advancement.create_heavitite.ufo.title": "Неопознанный падающий объект",
+  "advancement.create_heavitite.ufo.desc": "Впервые кристаллизуйте хевититовую смесь",
+  "advancement.create_heavitite.perfectly_vertical.title": "Строго вертикально.",
+  "advancement.create_heavitite.perfectly_vertical.desc": "Заставьте бесконечно тяжёлый блок хевитита пробить землю насквозь и достигнуть коренной породы"
+}
